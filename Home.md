@@ -30,6 +30,8 @@ example:
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/places
 {"coordinates":{"x":0.9999,"y":0.1},"name":"Super place","description":"place for super people","ownerId":1, "tags":["imba"]}
 
+## Get Filtered Places - returns list of places that match tags
+
 POST
 Consumes application/json
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/places/filtered
