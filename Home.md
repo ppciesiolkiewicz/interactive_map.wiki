@@ -28,7 +28,7 @@ Content: PlaceCreationTO
 example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/places
-{"coordinates":{"x":0.9999,"y":0.1},"name":"Super place","description":"place for super people","ownerId":1}
+{"coordinates":{"x":0.9999,"y":0.1},"name":"Super place","description":"place for super people","ownerId":1, "tags":["imba"]}
 
 ## Remove Place - removes place if ownerId and placeId are correct
 
@@ -48,4 +48,4 @@ Content: PlaceTO
 example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/places
-{"id":"testId1111111","coordinates":{"x":0.9999,"y":0.1},"name":"Super place","description":"place for super people","ownerId":1}
+{"id":"testId1111111","coordinates":{"x":0.9999,"y":0.1},"name":"Super place","description":"place for super people","ownerId":1, "tags":["imba"]}
