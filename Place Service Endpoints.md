@@ -1,4 +1,4 @@
-# Place Service Endpoints:
+
 
 ## Get All Places
 
