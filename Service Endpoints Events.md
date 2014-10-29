@@ -65,6 +65,7 @@ PUT
 Consumes application/json
 
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events/
+
 Content: EventTO 
 
 ### example:
