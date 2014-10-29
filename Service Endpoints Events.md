@@ -1,29 +1,34 @@
 ## Get All Events
 
 GET
+
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events
 
-example:
+### example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events
 
 ## Get Event - return first event found with given Id
 
 GET
+
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events/{id}
 
-example:
+### example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events/testId
 
 ## Create Event - return Id of created event
 
 POST
+
 Consumes application/json
+
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events/
+
 Content: EventCreationTO 
 
-example:
+### example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events
 {"placeId":"testPlaceId","name":"Super event","description":"event for super people","ownerId":1, "tags":["imba"]}
@@ -31,11 +36,14 @@ http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events
 ## Get Filtered Events - returns list of events that match tags
 
 POST
+
 Consumes application/json
+
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events/filtered
+
 Content: Set of tags ("strings") 
 
-example:
+### example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events
 [{"tags":["imba", "super"]}]
@@ -43,19 +51,24 @@ http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events
 ## Remove Event - removes event if ownerId and eventId are correct
 
 DELETE
+
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events/{id}/{ownerId}
 
-example:
+### example:
+
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events/testId/1
 
 ## Update Event - NOT SUPPORTED YET
 
 PUT
+
 Consumes application/json
+
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events/
 Content: EventTO 
 
-example:
+### example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events
+
 {"id":"testId1111111","placeId":"testPlaceId","name":"Super event","description":"event for super people","ownerId":1, "tags":["imba"]}
