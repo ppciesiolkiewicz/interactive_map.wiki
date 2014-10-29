@@ -4,7 +4,7 @@ GET
 
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/comments/target/{id}
 
-example:
+### example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/comments/target/testPlaceId
 
@@ -14,7 +14,7 @@ GET
 
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/comments/{id}
 
-example:
+### example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/comments/testCommentId
 
@@ -24,7 +24,7 @@ DELETE
 
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/comments/{id}/{ownerId}
 
-example:
+### example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/comments/testCommentId/1
 
@@ -38,7 +38,7 @@ http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/comments/
 
 Content: CommentTO
 
-example:
+### example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/comments/
 
