@@ -1,3 +1,7 @@
+## Description
+
+Rating system allows to rate targets with INTEGER values from 1 to 5 
+
 ## Get Rating For Target - returns average value of ratings for given target (Event or Place)
 
 GET
