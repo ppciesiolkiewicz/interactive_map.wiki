@@ -1,5 +1,4 @@
 
-
 ## Get All Places
 
 GET
