@@ -33,5 +33,7 @@ http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/comments/
 Content: CommentTO
 
 example:
+
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/comments/
+
 {"comment": "najlepszy komentarz", "ownerId": 1, "targetId": "target"}
