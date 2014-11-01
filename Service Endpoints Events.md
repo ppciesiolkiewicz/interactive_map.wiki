@@ -65,12 +65,12 @@ PUT
 
 Consumes application/json
 
-http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events/
+http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events?ownerId={id}
 
 Content: EventTO 
 
 ### example:
 
-http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events
+http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events?ownerId=1
 
-{"id":"testId1111111","placeId":"testPlaceId","name":"Super event","description":"event for super people","ownerId":1, "tags":["imba"], "date":123456789}
+{"id":"testId1111111","placeId":"testPlaceId","name":"Super event","description":"event for super people","ownerId":1, "tags":["imba"], "date":123456789123}
