@@ -40,10 +40,26 @@ Consumes: application/json
 
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/rates/
 
-Content: RateTO
+Content: RateCreationTO
 
 ### example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/rates/
 
 {"rate" : 1, "ownerId":1, "targetId":"target"}
+
+## Update Rate
+
+PUT
+
+Consumes: application/json
+
+http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/rates?ownerId={id}
+
+Content: RateTO
+
+### example:
+
+http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/rates?ownerId=1
+
+{"id":"stringId","rate" : 1, "ownerId":1, "targetId":"target"}
