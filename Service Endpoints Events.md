@@ -31,7 +31,7 @@ Content: EventCreationTO
 ### example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events
-{"placeId":"testPlaceId","name":"Super event","description":"event for super people","ownerId":1, "tags":["imba"]}
+{"placeId":"testPlaceId","name":"Super event","description":"event for super people","ownerId":1, "tags":["imba"], "date":123456765432}
 
 ## Get Filtered Events - returns list of events that match tags
 
@@ -73,4 +73,4 @@ Content: EventTO
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events
 
-{"id":"testId1111111","placeId":"testPlaceId","name":"Super event","description":"event for super people","ownerId":1, "tags":["imba"]}
+{"id":"testId1111111","placeId":"testPlaceId","name":"Super event","description":"event for super people","ownerId":1, "tags":["imba"], "date":123456789}
