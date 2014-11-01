@@ -62,4 +62,4 @@ Content: RateTO
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/rates?ownerId=1
 
-{"id":"stringId","rate" : 1, "ownerId":1, "targetId":"target"}
+{"id":"stringId", "rate" : 1, "ownerId":1, "targetId":"target"}
