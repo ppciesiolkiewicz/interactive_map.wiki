@@ -59,7 +59,7 @@ http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events/{id}/{ow
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events/testId/1
 
-## Update Event - NOT SUPPORTED YET
+## Update Event
 
 PUT
 
