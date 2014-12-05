@@ -44,4 +44,4 @@ Content: a file
 
 ### example:
 
-http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/pictures?ownerId=owner&targetId=target
+curl -v -include --form ownerId=owner --form targetId=target --form uploadedFile=@download.jpg http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/pictures
