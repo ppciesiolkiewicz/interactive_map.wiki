@@ -1,6 +1,6 @@
 ## Workflow
 
-user send via http POST an a file that will be saved on the disk on server side and publish under url, which will e stored in db. After calling GET on the endpoint user receives tru
+user send via http POST an a file that will be saved on the disk on server side and publish under url, which will e stored in db. After calling GET on the endpoint user receives PictureTO object that contains url to image
 
 ## Get All Pictures For Target - returns all pictures for given target (Event or Place)
 
