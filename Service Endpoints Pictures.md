@@ -7,6 +7,7 @@ user send via http POST an a file that will be saved on the disk on server side 
 {server ip}/images/{image_name}
 
 example:
+
 http://jbossas-interactivemap.rhcloud.com/images/lena.jpg
 
 ## Get All Pictures For Target - returns all pictures for given target (Event or Place)
