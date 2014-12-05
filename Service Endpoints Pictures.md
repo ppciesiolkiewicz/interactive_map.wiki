@@ -1,6 +1,13 @@
 ## Workflow
 
-user send via http POST an a file that will be saved on the disk on server side and publish under url, which will e stored in db. After calling GET on the endpoint user receives PictureTO object that contains url to image
+user send via http POST an a file that will be saved on the disk on server side and publish under url, which will e stored in db. After calling GET on the endpoint user receives PictureTO object that contains image name
+
+### images are avaliable under URL:
+
+{server ip}/images/{image_name}
+
+example:
+http://jbossas-interactivemap.rhcloud.com/images/lena.jpg
 
 ## Get All Pictures For Target - returns all pictures for given target (Event or Place)
 
@@ -44,4 +51,4 @@ Content: a file
 
 ### example:
 
-curl -v -include --form ownerId=owner --form targetId=target --form uploadedFile=@download.jpg http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/pictures
+curl -v -include --form uploadedFile=@lena.jpg http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/pictures?ownerId=owner&targetId=target
