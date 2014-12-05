@@ -19,7 +19,7 @@ example:
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/places
 //TODO add content when API will be added
 
-## Update Place
+## Update user - update user with given id
 
 PUT
 Consumes application/json
