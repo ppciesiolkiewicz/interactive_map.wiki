@@ -46,7 +46,7 @@ Content: Set of tags ("strings")
 
 example:
 
-http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/places
+http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/places/filtered
 
 [{"tags":["imba", "super"]}]
 
