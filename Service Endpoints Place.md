@@ -1,6 +1,7 @@
 ## Get All Places
 
 GET
+
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/places
 
 example:
@@ -10,6 +11,7 @@ http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/places
 ## Get Place - return first place found with given Id
 
 GET
+
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/places/{id}
 
 example:
@@ -19,8 +21,11 @@ http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/places/testId
 ## Create Place - return Id of created place
 
 POST
+
 Consumes application/json
+
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/places/
+
 Content: PlaceCreationTO 
 
 example:
@@ -31,8 +36,11 @@ http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/places
 ## Get Filtered Places - returns list of places that match tags
 
 POST
+
 Consumes application/json
+
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/places/filtered
+
 Content: Set of tags ("strings") 
 
 example:
@@ -51,11 +59,15 @@ http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/places/testId/1
 ## Update Place
 
 PUT
+
 Consumes application/json
+
 http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/places?ownerId={id}
+
 Content: PlaceTO 
 
 example:
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/places?ownerId=1
+
 {"id":"testId1111111","coordinates":{"longitude":0.9999,"latitude":0.1},"name":"Super place","description":"place for super people","ownerId":1, "tags":["imba"]}
