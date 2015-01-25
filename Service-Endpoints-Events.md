@@ -18,6 +18,16 @@ http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events/{id}
 
 http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events/testId
 
+
+## Get Events for Place
+
+GET
+
+http://[server_ip]:[port]/InteligentMapService-1.0/MapService/v1/events/target/{placeID}
+
+### example:
+
+http://127.0.0.1:8080/InteligentMapService-1.0/MapService/v1/events/target/testId
 ## Create Event - return Id of created event
 
 POST
